@@ -45,6 +45,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0565-array-nesting](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0565-array-nesting) |
+| [0605-can-place-flowers](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0654-maximum-binary-tree](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0682-baseball-game) |
@@ -771,6 +772,7 @@
 | [0011-container-with-most-water](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0435-non-overlapping-intervals](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0767-reorganize-string](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lakshayxdev/leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
